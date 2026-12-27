@@ -1,6 +1,6 @@
 # 自动发布工具
 
-[![LICENSE](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://github.com/shengyayun/deployer/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-brightgreen.svg)](https://github.com/shengyayun/deployer/blob/master/LICENSE)
 
 #### support
 - [x] VueCli 3
